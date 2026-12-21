@@ -9,9 +9,11 @@ export const NAME = 'Emil Ivanov'
 // Your photo. Set to null to show a grey placeholder instead.
 export const PROFILE_IMAGE = profilePhoto
 
-// Put your CV in /public (e.g. public/cv.pdf) and set this to './cv.pdf'.
-// While empty, the "Download CV" button is hidden.
-export const CV_URL = ''
+// CV per language (files in /public). Set to '' to hide the "Download CV" button.
+export const CV_URL = {
+  en: './cv-emil-ivanov-en.pdf',
+  fr: './cv-emil-ivanov-fr.pdf',
+}
 
 export const SOCIALS = [
   { label: 'GitHub', href: 'https://github.com/emil26ivanov' },
@@ -49,7 +51,7 @@ const PROJECTS = [
 const SKILL_ITEMS = {
   web: ['HTML / CSS', 'Vue', 'React', 'Express', 'PostgreSQL'],
   mobile: ['SwiftUI', 'Xcode', 'Core Location'],
-  languages: ['JavaScript', 'Swift', 'Java', 'C#', 'SQL'],
+  languages: ['JavaScript', 'Java', 'Kotlin', 'PHP', 'C#', 'Swift', 'SQL'],
   tools: ['Git / GitHub', 'Figma', 'VS Code'],
 }
 
@@ -84,7 +86,7 @@ const en = {
       { label: 'School', value: 'Collège Ahuntsic' },
       { label: 'Program', value: 'Computer Science Technology' },
       { label: 'Graduation', value: '2027' },
-      { label: 'Languages', value: 'English, French' },
+      { label: 'Languages', value: 'French, English, Bulgarian' },
     ],
   },
   contact: {
@@ -128,7 +130,7 @@ const fr = {
       { label: 'École', value: 'Collège Ahuntsic' },
       { label: 'Programme', value: 'Techniques de l’informatique' },
       { label: 'Diplomation', value: '2027' },
-      { label: 'Langues', value: 'Anglais, français' },
+      { label: 'Langues', value: 'Français, anglais, bulgare' },
     ],
   },
   contact: {
