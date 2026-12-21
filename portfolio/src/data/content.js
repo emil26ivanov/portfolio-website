@@ -83,7 +83,7 @@ const en = {
     facts: [
       { label: 'School', value: 'Collège Ahuntsic' },
       { label: 'Program', value: 'Computer Science Technology' },
-      { label: 'Graduation', value: '[2027]' },
+      { label: 'Graduation', value: '2027' },
       { label: 'Languages', value: 'English, French' },
     ],
   },
@@ -127,7 +127,7 @@ const fr = {
     facts: [
       { label: 'École', value: 'Collège Ahuntsic' },
       { label: 'Programme', value: 'Techniques de l’informatique' },
-      { label: 'Diplomation', value: '[2027]' },
+      { label: 'Diplomation', value: '2027' },
       { label: 'Langues', value: 'Anglais, français' },
     ],
   },

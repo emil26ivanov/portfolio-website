@@ -3,7 +3,6 @@
 Everything below is in `src/data/content.js` unless noted.
 
 - [ ] **CV**: put your PDF at `public/cv.pdf`, then set `CV_URL = './cv.pdf'`. The "Download CV" button appears automatically.
-- [ ] **Graduation year**: replace `[2027]` (English and French `facts`).
 - [ ] **Program name**: I guessed "Computer Science Technology / Techniques de l’informatique" (Collège Ahuntsic, from your git email). Fix if wrong.
 - [ ] **More projects**: add objects to `PROJECTS` (2 or 4 looks best in the grid).
 - [ ] **Skills**: check the lists in `SKILL_ITEMS`; remove anything you wouldn't want to be asked about in an interview.
