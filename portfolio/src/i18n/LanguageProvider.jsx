@@ -9,7 +9,7 @@ function getInitialLanguage() {
     const saved = localStorage.getItem(STORAGE_KEY)
     if (LANGUAGES.includes(saved)) return saved
   } catch {
-    // Storage unavailable (private mode) — fall through to browser language
+    // Storage unavailable (private mode): fall through to browser language
   }
   return navigator.language?.startsWith('fr') ? 'fr' : 'en'
 }
@@ -22,7 +22,7 @@ export default function LanguageProvider({ children }) {
     try {
       localStorage.setItem(STORAGE_KEY, lang)
     } catch {
-      // Ignore — the choice just won't persist
+      // Ignore: the choice just won't persist
     }
   }, [lang])
 

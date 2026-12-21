@@ -19,18 +19,6 @@ export const SOCIALS = [
 // Projects. `href` = GitHub or live demo, `image` = screenshot import (see TODO.md).
 const PROJECTS = [
   {
-    id: 'servicedesk-mobile',
-    name: 'ServiceDesk Mobile',
-    year: '2026',
-    tags: ['Swift', 'SwiftUI', 'MVVM', 'Core Location'],
-    href: '',
-    image: null,
-    description: {
-      en: 'SwiftUI iOS app to create and track IT support requests, with accounts, location, dark mode and French/English.',
-      fr: 'Application iOS en SwiftUI pour créer et suivre des demandes d’intervention informatique, avec comptes, localisation, mode sombre et français/anglais.',
-    },
-  },
-  {
     id: 'tutor-app',
     name: 'Tutor App',
     year: '2026',
@@ -38,8 +26,20 @@ const PROJECTS = [
     href: 'https://github.com/emil26ivanov/tutor-app',
     image: null,
     description: {
-      en: 'Full-stack tutoring app: students book sessions, tutors manage their slots, and an admin manages subjects.',
-      fr: 'Application de tutorat full-stack : les élèves réservent des séances, les tuteurs gèrent leurs créneaux et un admin gère les matières.',
+      en: 'A tutoring web app. Students book sessions, tutors manage their time slots and an admin manages the subjects.',
+      fr: 'Une application web de tutorat. Les élèves réservent des séances, les tuteurs gèrent leurs créneaux et un admin gère les matières.',
+    },
+  },
+  {
+    id: 'snake',
+    name: 'Snake',
+    year: '2026',
+    tags: ['Java', 'Swing'],
+    href: 'https://github.com/emil26ivanov/Snake',
+    image: null,
+    description: {
+      en: 'The classic Snake game, made in Java. Eat the food, get longer and don’t hit yourself.',
+      fr: 'Le jeu Snake classique, fait en Java. On mange, on grandit et on évite de se toucher.',
     },
   },
 ]
@@ -60,8 +60,7 @@ const en = {
   ],
   menu: { open: 'Menu', close: 'Close' },
   hero: {
-    status: 'Open to internships — Summer 2027',
-    headline: "Hi, I'm Emil — a computer science student in Montréal who builds web and mobile apps.",
+    headline: "Hi, I'm Emil. I study computer science in Montréal and I build web and mobile apps.",
     cv: 'Download CV',
     photoAlt: 'Portrait of Emil Ivanov',
   },
@@ -79,7 +78,7 @@ const en = {
     photoAlt: 'Portrait of Emil Ivanov',
     photoPlaceholder: 'Your photo',
     statement:
-      "I'm a computer science student who likes turning ideas into things people can use — websites and iOS apps. I'm looking for an internship where I can learn from a real team and ship real work.",
+      "I like turning ideas into websites and apps that people can use. I'm looking for an internship where I can learn from a real team and do real work.",
     facts: [
       { label: 'School', value: 'Collège Ahuntsic' },
       { label: 'Program', value: 'Computer Science Technology' },
@@ -106,8 +105,7 @@ const fr = {
   ],
   menu: { open: 'Menu', close: 'Fermer' },
   hero: {
-    status: 'Ouvert aux stages — été 2027',
-    headline: 'Salut, moi c’est Emil — étudiant en informatique à Montréal. Je crée des applications web et mobiles.',
+    headline: 'Salut, moi c’est Emil. J’étudie l’informatique à Montréal et je crée des applications web et mobiles.',
     cv: 'Télécharger mon CV',
     photoAlt: 'Portrait d’Emil Ivanov',
   },
@@ -125,7 +123,7 @@ const fr = {
     photoAlt: 'Portrait d’Emil Ivanov',
     photoPlaceholder: 'Votre photo',
     statement:
-      'Je suis étudiant en informatique et j’aime transformer des idées en choses utiles — des sites web et des applications iOS. Je cherche un stage où je pourrai apprendre d’une vraie équipe et livrer du vrai travail.',
+      'J’aime transformer des idées en sites web et en applications que les gens peuvent utiliser. Je cherche un stage où je pourrai apprendre avec une vraie équipe et faire du vrai travail.',
     facts: [
       { label: 'École', value: 'Collège Ahuntsic' },
       { label: 'Programme', value: 'Techniques de l’informatique' },

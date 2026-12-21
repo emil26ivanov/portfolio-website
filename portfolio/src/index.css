@@ -1,4 +1,4 @@
-/* Design tokens — mirrored from the Figma variables */
+/* Design tokens: mirrored from the Figma variables */
 :root {
   --color-ink: #111111;
   --color-muted: #6b6b6b;
@@ -90,7 +90,7 @@ img {
   outline-offset: 3px;
 }
 
-/* Shared section wrapper — keeps the side gutter consistent */
+/* Shared section wrapper: keeps the side gutter consistent */
 .container {
   padding-inline: var(--page-gutter);
 }

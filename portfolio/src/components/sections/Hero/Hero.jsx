@@ -6,17 +6,11 @@ import styles from './Hero.module.css'
 
 export default function Hero() {
   const { t } = useLanguage()
-  const { status, headline, cv, photoAlt } = t.hero
+  const { headline, cv, photoAlt } = t.hero
 
   return (
     <section className={`container ${styles.hero}`}>
-      <div className={styles.intro}>
-        <Photo src={PROFILE_IMAGE} alt={photoAlt} placeholder="EI" className={styles.avatar} />
-        <p className={styles.status}>
-          <span className={styles.dot} aria-hidden="true" />
-          {status}
-        </p>
-      </div>
+      <Photo src={PROFILE_IMAGE} alt={photoAlt} placeholder="EI" className={styles.avatar} />
 
       <h1 className={styles.headline}>{headline}</h1>
 

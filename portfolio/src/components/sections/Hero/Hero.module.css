@@ -7,34 +7,9 @@
   padding-bottom: 120px;
 }
 
-.intro {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-
 .avatar {
-  width: 56px;
-  height: 56px;
-  border-radius: 50%;
-}
-
-.status {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 8px 14px;
-  border: var(--border);
-  border-radius: 999px;
-  font-family: var(--font-mono);
-  font-size: var(--text-mono);
-}
-
-.dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--color-green);
+  width: 96px;
+  height: 96px;
 }
 
 .headline {
