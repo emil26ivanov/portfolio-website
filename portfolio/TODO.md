@@ -5,7 +5,6 @@ Everything below is in `src/data/content.js` unless noted.
 - [ ] **CV**: put your PDF at `public/cv.pdf`, then set `CV_URL = './cv.pdf'`. The "Download CV" button appears automatically.
 - [ ] **Graduation year**: replace `[2027]` (English and French `facts`).
 - [ ] **Program name**: I guessed "Computer Science Technology / Techniques de l’informatique" (Collège Ahuntsic, from your git email). Fix if wrong.
-- [ ] **Snake screenshot**: save images in `src/assets/` (e.g. `snake.png`), import them at the top of `content.js`, and set `image: snakeImage` on the project. Until then a grey box shows.
 - [ ] **More projects**: add objects to `PROJECTS` (2 or 4 looks best in the grid).
 - [ ] **Skills**: check the lists in `SKILL_ITEMS`; remove anything you wouldn't want to be asked about in an interview.
 - [ ] **Profile photo**: uses `src/assets/profile.jpg`. Replace that file to change it, or set `PROFILE_IMAGE = null` for a placeholder.

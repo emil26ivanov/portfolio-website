@@ -1,6 +1,7 @@
 // All site copy lives here. Edit text in one place; components only render it.
 import profilePhoto from '../assets/profile.jpg'
 import tutorAppImage from '../assets/tutor-app.webp'
+import snakeImage from '../assets/snake.png'
 
 export const EMAIL = 'emil.ivanov207@gmail.com'
 export const NAME = 'Emil Ivanov'
@@ -37,7 +38,7 @@ const PROJECTS = [
     year: '2026',
     tags: ['Java', 'Swing'],
     href: 'https://github.com/emil26ivanov/Snake',
-    image: null,
+    image: snakeImage,
     description: {
       en: 'The classic Snake game, made in Java. Eat the food, get longer and don’t hit yourself.',
       fr: 'Le jeu Snake classique, fait en Java. On mange, on grandit et on évite de se toucher.',
