@@ -1,0 +1,14 @@
+.photo {
+  width: 100%;
+  object-fit: cover;
+  background: var(--color-surface);
+  border-radius: 4px;
+}
+
+.placeholder {
+  display: grid;
+  place-items: center;
+  font-family: var(--font-mono);
+  font-size: var(--text-mono);
+  color: var(--color-muted);
+}

@@ -1,34 +1,32 @@
 /* Design tokens — mirrored from the Figma variables */
 :root {
-  --color-ink: #0a0a0a;
-  --color-body: #444444;
-  --color-muted: #666666;
-  --color-placeholder: #f1f1f1;
+  --color-ink: #111111;
+  --color-muted: #6b6b6b;
+  --color-line: #e6e6e6;
+  --color-surface: #f2f2f2;
   --color-white: #ffffff;
+  --color-accent: #2f5bff;
+  --color-green: #1db954;
 
   --font-sans: 'Manrope', system-ui, sans-serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
 
   /* Fluid type: mobile size → desktop size (designed at 390px and 1440px) */
-  --text-display: clamp(52px, 8.9vw, 128px);
-  --text-h2: clamp(44px, 5.56vw, 80px);
-  --text-statement: clamp(30px, 3.33vw, 48px);
-  --text-email: clamp(21px, 3.33vw, 48px);
-  --text-project: clamp(28px, 3.6vw, 52px);
-  --text-h3: clamp(30px, 2.5vw, 36px);
-  --text-body-lg: clamp(17px, 1.32vw, 19px);
-  --text-body: 16px;
-  --text-small: 15px;
+  --text-display: clamp(38px, 5vw, 72px);
+  --text-h2: clamp(44px, 5vw, 72px);
+  --text-contact: clamp(48px, 6.67vw, 96px);
+  --text-statement: clamp(22px, 1.95vw, 28px);
+  --text-email: clamp(20px, 1.95vw, 28px);
+  --text-project: clamp(26px, 2.2vw, 32px);
   --text-mono: 13px;
   --text-mono-sm: 12px;
 
-  --page-gutter: 48px;
-  --border: 1px solid var(--color-ink);
+  --page-gutter: clamp(20px, 8.33vw, 120px);
+  --border: 1px solid var(--color-line);
 }
 
 @media (max-width: 767px) {
   :root {
-    --page-gutter: 20px;
     --text-mono: 12px;
   }
 }
@@ -95,6 +93,16 @@ img {
 /* Shared section wrapper — keeps the side gutter consistent */
 .container {
   padding-inline: var(--page-gutter);
+}
+
+.section {
+  padding-block: 80px;
+}
+
+@media (max-width: 767px) {
+  .section {
+    padding-block: 56px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

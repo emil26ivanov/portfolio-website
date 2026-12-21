@@ -1,5 +1,14 @@
 .label {
+  display: flex;
+  gap: 16px;
   font-family: var(--font-mono);
   font-size: var(--text-mono);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.number {
   color: var(--color-muted);
+  font-weight: 400;
 }

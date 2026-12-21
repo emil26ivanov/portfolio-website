@@ -1,18 +1,10 @@
 import styles from './Button.module.css'
 
-/**
- * Link styled as a button.
- * variant: 'primary' (solid black) | 'secondary' (text link on desktop, outlined on mobile)
- */
-export default function Button({ href, icon, variant = 'primary', children }) {
+/** Link styled as a pill button. variant: 'primary' (solid) | 'secondary' (outlined) */
+export default function Button({ variant = 'primary', children, ...props }) {
   return (
-    <a href={href} className={`${styles.button} ${styles[variant]}`}>
-      <span>{children}</span>
-      {icon && (
-        <span className={styles.icon} aria-hidden="true">
-          {icon}
-        </span>
-      )}
+    <a className={`${styles.button} ${styles[variant]}`} {...props}>
+      {children}
     </a>
   )
 }

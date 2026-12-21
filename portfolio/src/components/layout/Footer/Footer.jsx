@@ -9,13 +9,12 @@ export default function Footer() {
 
   return (
     <footer className={`container ${styles.footer}`}>
-      <p className={styles.copyright}>
+      <p>
         © {year} {NAME}
       </p>
-      <p className={styles.credit}>{t.footer.credit}</p>
+      <p className={styles.location}>{t.footer.location}</p>
       <a href="#top" className={styles.backToTop}>
-        <span className={styles.long}>{t.footer.backToTop}</span>
-        <span className={styles.short}>{t.footer.backToTopShort}</span> ↑
+        {t.footer.backToTop} ↑
       </a>
     </footer>
   )

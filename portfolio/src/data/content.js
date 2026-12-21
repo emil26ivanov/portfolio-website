@@ -1,174 +1,145 @@
 // All site copy lives here. Edit text in one place; components only render it.
+import profilePhoto from '../assets/profile.jpg'
 
 export const EMAIL = 'emil.ivanov207@gmail.com'
 export const NAME = 'Emil Ivanov'
-export const TIME_ZONE = 'America/Toronto'
+
+// Your photo. Set to null to show a grey placeholder instead.
+export const PROFILE_IMAGE = profilePhoto
+
+// Put your CV in /public (e.g. public/cv.pdf) and set this to './cv.pdf'.
+// While empty, the "Download CV" button is hidden.
+export const CV_URL = ''
 
 export const SOCIALS = [
   { label: 'GitHub', href: 'https://github.com/emil26ivanov' },
   { label: 'LinkedIn', href: 'https://linkedin.com/in/emil-ivanov-8879b7414' },
-  { label: 'Instagram', href: 'https://www.instagram.com/boo_gah_ti/' },
 ]
 
+// Projects. `href` = GitHub or live demo, `image` = screenshot import (see TODO.md).
 const PROJECTS = [
-  //{ id: 'project-1', name: '[Project name]', year: '[Year]', href: '#' },
+  {
+    id: 'servicedesk-mobile',
+    name: 'ServiceDesk Mobile',
+    year: '2026',
+    tags: ['Swift', 'SwiftUI', 'MVVM', 'Core Location'],
+    href: '',
+    image: null,
+    description: {
+      en: 'SwiftUI iOS app to create and track IT support requests, with accounts, location, dark mode and French/English.',
+      fr: 'Application iOS en SwiftUI pour créer et suivre des demandes d’intervention informatique, avec comptes, localisation, mode sombre et français/anglais.',
+    },
+  },
+  {
+    id: 'tutor-app',
+    name: 'Tutor App',
+    year: '2026',
+    tags: ['Vue 3', 'Express', 'PostgreSQL', 'JWT'],
+    href: 'https://github.com/emil26ivanov/tutor-app',
+    image: null,
+    description: {
+      en: 'Full-stack tutoring app: students book sessions, tutors manage their slots, and an admin manages subjects.',
+      fr: 'Application de tutorat full-stack : les élèves réservent des séances, les tuteurs gèrent leurs créneaux et un admin gère les matières.',
+    },
+  },
 ]
+
+const SKILL_ITEMS = {
+  web: ['HTML / CSS', 'Vue', 'React', 'Express', 'PostgreSQL'],
+  mobile: ['SwiftUI', 'Xcode', 'Core Location'],
+  languages: ['JavaScript', 'Swift', 'Java', 'C#', 'SQL'],
+  tools: ['Git / GitHub', 'Figma', 'VS Code'],
+}
 
 const en = {
   nav: [
-    { label: 'Work', href: '#work' },
-    { label: 'Services', href: '#services' },
+    { label: 'Projects', href: '#work' },
+    { label: 'Skills', href: '#skills' },
     { label: 'About', href: '#about' },
     { label: 'Contact', href: '#contact' },
   ],
   menu: { open: 'Menu', close: 'Close' },
   hero: {
-    headline: ['I build', 'websites for', 'people with ideas.'],
-    intro:
-      "I'm Emil, a developer based in Montréal. I design and code clean, fast websites for small businesses, freelancers and anyone starting something new.",
-    primaryCta: 'Start a project',
-    secondaryCta: 'See work',
-    meta: {
-      basedIn: 'Based in',
-      location: 'Montréal, QC',
-      localTime: 'Local time',
-      currently: 'Currently',
-      status: 'Taking on freelance work',
-    },
+    status: 'Open to internships — Summer 2027',
+    headline: "Hi, I'm Emil — a computer science student in Montréal who builds web and mobile apps.",
+    cv: 'Download CV',
+    photoAlt: 'Portrait of Emil Ivanov',
   },
   work: {
+    label: 'Selected projects',
     title: 'Selected work',
-    hint: 'Hover a project to preview',
-    empty: {
-      title: 'Projects coming soon.',
-      text: "I'm working on them right now. Come back later to see them.",
-      cta: 'Or start one with me',
-    },
-    projectTypes: [
-      '[Type — e.g. Website]',
-      '[Type — e.g. Web app]',
-      '[Type — e.g. Landing page]',
-      '[Type — e.g. Redesign]',
-    ],
+    screenshot: 'Project screenshot',
   },
-  services: {
-    label: 'What I do',
-    items: [
-      {
-        title: 'Websites',
-        description:
-          'A full site for your business, designed and coded from scratch. Fast, mobile-first and easy to update.',
-      },
-      {
-        title: 'Redesigns',
-        description:
-          'Your site works but looks dated. I rebuild it so it matches how good your business actually is.',
-      },
-      {
-        title: 'Landing pages',
-        description:
-          'One focused page for a launch, an event or a product. Built to get people to click the button.',
-      },
-    ],
+  skills: {
+    label: 'Skills',
+    groups: { web: 'Web', mobile: 'Mobile', languages: 'Languages', tools: 'Tools' },
   },
   about: {
     label: 'About',
-    photoAlt: 'Portrait of Emil',
+    photoAlt: 'Portrait of Emil Ivanov',
+    photoPlaceholder: 'Your photo',
     statement:
-      'Right now I build websites. Next comes branding, marketing and, one day, a studio of my own.',
+      "I'm a computer science student who likes turning ideas into things people can use — websites and iOS apps. I'm looking for an internship where I can learn from a real team and ship real work.",
     facts: [
-      { label: 'Based in', value: 'Montréal, QC' },
-      { label: 'Approach', value: 'No templates. Every site is one of a kind.' },
-      { label: 'Every project', value: 'Design, code, launch & support' },
+      { label: 'School', value: 'Collège Ahuntsic' },
+      { label: 'Program', value: 'Computer Science Technology' },
+      { label: 'Graduation', value: '[2027]' },
+      { label: 'Languages', value: 'English, French' },
     ],
   },
   contact: {
     label: 'Contact',
-    headline: 'Got a project?',
+    headline: "Let's work together.",
   },
   footer: {
-    credit: 'Designed and built by me',
+    location: 'Montréal, QC',
     backToTop: 'Back to top',
-    backToTopShort: 'Top',
   },
 }
 
 const fr = {
   nav: [
     { label: 'Projets', href: '#work' },
-    { label: 'Services', href: '#services' },
+    { label: 'Compétences', href: '#skills' },
     { label: 'À propos', href: '#about' },
     { label: 'Contact', href: '#contact' },
   ],
   menu: { open: 'Menu', close: 'Fermer' },
   hero: {
-    headline: ['Je crée des', 'sites pour ceux', 'qui ont des idées.'],
-    intro:
-      'Je suis Emil, développeur à Montréal. Je conçois et code des sites clairs et rapides pour les petites entreprises, les travailleurs autonomes et ceux qui lancent un projet.',
-    primaryCta: 'Démarrer un projet',
-    secondaryCta: 'Voir les projets',
-    meta: {
-      basedIn: 'Basé à',
-      location: 'Montréal, QC',
-      localTime: 'Heure locale',
-      currently: 'Actuellement',
-      status: 'Disponible pour des contrats',
-    },
+    status: 'Ouvert aux stages — été 2027',
+    headline: 'Salut, moi c’est Emil — étudiant en informatique à Montréal. Je crée des applications web et mobiles.',
+    cv: 'Télécharger mon CV',
+    photoAlt: 'Portrait d’Emil Ivanov',
   },
   work: {
-    title: 'Projets choisis',
-    hint: 'Survolez un projet pour l’aperçu',
-    empty: {
-      title: 'Projets à venir.',
-      text: 'J’y travaille en ce moment. Revenez bientôt pour les découvrir.',
-      cta: 'Ou lancez-en un avec moi',
-    },
-    projectTypes: [
-      '[Type — ex. Site web]',
-      '[Type — ex. Application web]',
-      '[Type — ex. Page d’atterrissage]',
-      '[Type — ex. Refonte]',
-    ],
+    label: 'Projets choisis',
+    title: 'Mes projets',
+    screenshot: 'Capture du projet',
   },
-  services: {
-    label: 'Ce que je fais',
-    items: [
-      {
-        title: 'Sites web',
-        description:
-          'Un site complet pour votre entreprise, conçu et codé sur mesure. Rapide, pensé mobile d’abord et facile à mettre à jour.',
-      },
-      {
-        title: 'Refontes',
-        description:
-          'Votre site fonctionne, mais il a vieilli. Je le reconstruis pour qu’il soit à la hauteur de votre entreprise.',
-      },
-      {
-        title: 'Pages d’atterrissage',
-        description:
-          'Une seule page ciblée pour un lancement, un événement ou un produit. Conçue pour qu’on clique sur le bouton.',
-      },
-    ],
+  skills: {
+    label: 'Compétences',
+    groups: { web: 'Web', mobile: 'Mobile', languages: 'Langages', tools: 'Outils' },
   },
   about: {
     label: 'À propos',
-    photoAlt: 'Portrait d’Emil',
+    photoAlt: 'Portrait d’Emil Ivanov',
+    photoPlaceholder: 'Votre photo',
     statement:
-      'Pour l’instant, je crée des sites web. Ensuite viendront l’image de marque, le marketing et, un jour, mon propre studio.',
+      'Je suis étudiant en informatique et j’aime transformer des idées en choses utiles — des sites web et des applications iOS. Je cherche un stage où je pourrai apprendre d’une vraie équipe et livrer du vrai travail.',
     facts: [
-      { label: 'Basé à', value: 'Montréal, QC' },
-      { label: 'Approche', value: 'Aucun gabarit. Chaque site est unique.' },
-      { label: 'Chaque projet', value: 'Design, code, lancement et soutien' },
+      { label: 'École', value: 'Collège Ahuntsic' },
+      { label: 'Programme', value: 'Techniques de l’informatique' },
+      { label: 'Diplomation', value: '[2027]' },
+      { label: 'Langues', value: 'Anglais, français' },
     ],
   },
   contact: {
     label: 'Contact',
-    headline: 'Un projet en tête?',
+    headline: 'Travaillons ensemble.',
   },
   footer: {
-    credit: 'Conçu et codé par moi',
+    location: 'Montréal, QC',
     backToTop: 'Retour en haut',
-    backToTopShort: 'Haut',
   },
 }
 
@@ -176,8 +147,10 @@ export const CONTENT = { en, fr }
 export const LANGUAGES = ['en', 'fr']
 
 export function getProjects(lang) {
-  return PROJECTS.map((project, index) => ({
-    ...project,
-    type: CONTENT[lang].work.projectTypes[index],
-  }))
+  return PROJECTS.map(({ description, ...project }) => ({ ...project, description: description[lang] }))
+}
+
+export function getSkills(lang) {
+  const titles = CONTENT[lang].skills.groups
+  return Object.entries(SKILL_ITEMS).map(([key, items]) => ({ key, title: titles[key], items }))
 }

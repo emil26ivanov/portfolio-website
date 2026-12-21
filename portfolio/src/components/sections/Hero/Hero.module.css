@@ -1,113 +1,60 @@
 .hero {
-  padding-top: 120px;
-  padding-bottom: 56px;
-}
-
-.headline {
-  font-size: var(--text-display);
-  font-weight: 800;
-  line-height: 0.9;
-  letter-spacing: -0.045em;
-}
-
-/* Desktop keeps the designed line breaks; mobile lets the text wrap */
-.line {
-  display: block;
-}
-
-.introRow {
   display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
+  flex-direction: column;
+  align-items: flex-start;
   gap: 40px;
-  padding-top: 88px;
+  padding-top: 120px;
+  padding-bottom: 120px;
 }
 
 .intro {
   display: flex;
-  align-items: flex-start;
-  gap: 20px;
-}
-
-.photo {
-  flex-shrink: 0;
-  width: 72px;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  object-position: center 20%;
-}
-
-.introText {
-  max-width: 440px;
-  font-size: var(--text-body-lg);
-  line-height: 1.5;
-}
-
-.ctas {
-  display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 16px;
 }
 
-.meta {
-  display: flex;
-  gap: 48px;
-  margin-top: 72px;
-  padding-top: 20px;
-  border-top: var(--border);
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border: var(--border);
+  border-radius: 999px;
   font-family: var(--font-mono);
   font-size: var(--text-mono);
 }
 
-.metaItem {
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-green);
+}
+
+.headline {
+  max-width: 1120px;
+  font-size: var(--text-display);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+
+.ctas {
   display: flex;
-  gap: 2ch;
+  flex-wrap: wrap;
+  gap: 12px;
 }
-
-.metaLabel {
-  color: var(--color-muted);
-}
-
-/* ---------- Mobile ---------- */
 
 @media (max-width: 767px) {
   .hero {
-    padding-top: 56px;
-    padding-bottom: 40px;
-  }
-
-  .line {
-    display: inline;
-  }
-
-  .introRow {
-    flex-direction: column;
-    align-items: stretch;
     gap: 32px;
-    padding-top: 36px;
-  }
-
-  .intro {
-    gap: 16px;
-  }
-
-  .photo {
-    width: 56px;
-  }
-
-  .ctas {
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  .meta {
-    flex-direction: column;
-    gap: 10px;
-    margin-top: 48px;
-    padding-top: 16px;
-  }
-
-  .metaItem {
-    justify-content: space-between;
+    padding-top: 56px;
+    padding-bottom: 72px;
   }
 }

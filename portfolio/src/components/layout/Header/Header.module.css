@@ -11,24 +11,24 @@
 
 .logo {
   font-size: 18px;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.02em;
 }
 
 .right {
   display: flex;
   align-items: center;
-  gap: 32px;
+  gap: 48px;
 }
 
 .navList {
   display: flex;
-  gap: 32px;
+  gap: 36px;
 }
 
 .navLink {
-  font-size: var(--text-small);
-  font-weight: 500;
+  font-family: var(--font-mono);
+  font-size: var(--text-mono);
 }
 
 .navLink:hover {
@@ -61,6 +61,7 @@
     align-items: center;
     height: 44px;
     padding-inline: 16px;
+    border-radius: 999px;
     background: var(--color-ink);
     color: var(--color-white);
     font-size: 14px;
@@ -95,8 +96,9 @@
   .navLink {
     display: block;
     padding-block: 16px;
+    font-family: var(--font-sans);
     font-size: 28px;
-    font-weight: 700;
+    font-weight: 600;
     letter-spacing: -0.03em;
   }
 }

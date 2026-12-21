@@ -8,7 +8,7 @@ export default function Contact() {
 
   return (
     <section id="contact" className={`container ${styles.contact}`}>
-      <SectionLabel>{t.contact.label}</SectionLabel>
+      <SectionLabel number="04">{t.contact.label}</SectionLabel>
 
       <h2 className={styles.headline}>{t.contact.headline}</h2>
 
@@ -20,10 +20,7 @@ export default function Contact() {
         {SOCIALS.map((social) => (
           <li key={social.label}>
             <a href={social.href} target="_blank" rel="noreferrer" className={styles.social}>
-              {social.label}
-              <span className={styles.arrow} aria-hidden="true">
-                ↗
-              </span>
+              {social.label} <span aria-hidden="true">↗</span>
             </a>
           </li>
         ))}
