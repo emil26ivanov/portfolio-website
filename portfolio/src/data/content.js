@@ -1,5 +1,6 @@
 // All site copy lives here. Edit text in one place; components only render it.
 import profilePhoto from '../assets/profile.jpg'
+import tutorAppImage from '../assets/tutor-app.webp'
 
 export const EMAIL = 'emil.ivanov207@gmail.com'
 export const NAME = 'Emil Ivanov'
@@ -24,7 +25,7 @@ const PROJECTS = [
     year: '2026',
     tags: ['Vue 3', 'Express', 'PostgreSQL', 'JWT'],
     href: 'https://github.com/emil26ivanov/tutor-app',
-    image: null,
+    image: tutorAppImage,
     description: {
       en: 'A tutoring web app. Students book sessions, tutors manage their time slots and an admin manages the subjects.',
       fr: 'Une application web de tutorat. Les élèves réservent des séances, les tuteurs gèrent leurs créneaux et un admin gère les matières.',
