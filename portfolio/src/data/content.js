@@ -49,8 +49,8 @@ const PROJECTS = [
 ]
 
 const SKILL_ITEMS = {
-  web: ['HTML / CSS', 'Vue', 'React', 'Express', 'PostgreSQL'],
-  mobile: ['SwiftUI', 'Xcode', 'Core Location'],
+  web: ['HTML / CSS', 'Vue', 'React', 'Express', '.NET', 'PostgreSQL'],
+  mobile: ['SwiftUI', 'Jetpack Compose', 'Xcode', 'Core Location'],
   languages: ['JavaScript', 'Java', 'Kotlin', 'PHP', 'C#', 'Swift', 'SQL'],
   tools: ['Git / GitHub', 'Figma', 'VS Code'],
 }
