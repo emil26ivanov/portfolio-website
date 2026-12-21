@@ -7,11 +7,6 @@
   padding-bottom: 120px;
 }
 
-.avatar {
-  width: 96px;
-  height: 96px;
-}
-
 .headline {
   max-width: 1120px;
   font-size: var(--text-display);

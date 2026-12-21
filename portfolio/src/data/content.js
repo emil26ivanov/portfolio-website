@@ -64,7 +64,6 @@ const en = {
   hero: {
     headline: "Hi, I'm Emil. I study computer science in Montréal and I build web and mobile apps.",
     cv: 'Download CV',
-    photoAlt: 'Portrait of Emil Ivanov',
   },
   work: {
     label: 'Selected projects',
@@ -109,7 +108,6 @@ const fr = {
   hero: {
     headline: 'Salut, moi c’est Emil. J’étudie l’informatique à Montréal et je crée des applications web et mobiles.',
     cv: 'Télécharger mon CV',
-    photoAlt: 'Portrait d’Emil Ivanov',
   },
   work: {
     label: 'Projets choisis',
